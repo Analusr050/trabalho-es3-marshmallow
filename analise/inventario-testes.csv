@@ -1,0 +1,654 @@
+arquivo,classe,metodo,linha,casos,nivel,justificativa
+tests/test_context.py,TestContext,test_context_load_dump,31,1,integracao,Context experimental em cooperação com Schema/fields durante load.
+tests/test_context.py,TestContext,test_context_method,55,1,integracao,Context experimental em cooperação com Schema/fields durante load.
+tests/test_context.py,TestContext,test_context_function,66,1,integracao,Context experimental em cooperação com Schema/fields durante load.
+tests/test_context.py,TestContext,test_function_field_handles_bound_serializer,79,1,integracao,Context experimental em cooperação com Schema/fields durante load.
+tests/test_context.py,TestContext,test_nested_fields_inherit_context,95,1,integracao,Context experimental em cooperação com Schema/fields durante load.
+tests/test_context.py,TestContext,test_nested_list_fields_inherit_context,109,1,integracao,Context experimental em cooperação com Schema/fields durante load.
+tests/test_context.py,TestContext,test_nested_dict_fields_inherit_context,130,1,integracao,Context experimental em cooperação com Schema/fields durante load.
+tests/test_context.py,TestContext,test_nested_field_with_unpicklable_object_in_context,151,1,integracao,Context experimental em cooperação com Schema/fields durante load.
+tests/test_context.py,TestContext,test_function_field_passed_serialize_with_context,167,1,integracao,Context experimental em cooperação com Schema/fields durante load.
+tests/test_context.py,TestContext,test_function_field_deserialization_with_context,178,1,integracao,Context experimental em cooperação com Schema/fields durante load.
+tests/test_context.py,TestContext,test_decorated_processors_with_context,190,1,integracao,Context experimental em cooperação com Schema/fields durante load.
+tests/test_context.py,TestContext,test_validates_schema_with_context,235,1,integracao,Context experimental em cooperação com Schema/fields durante load.
+tests/test_decorators.py,,test_decorated_processors,22,2,integracao,"Hooks/decoradores (pre_load, post_load, validates) atravessam Schema e fields."
+tests/test_decorators.py,,test_decorated_processor_returning_none,99,3,integracao,"Hooks/decoradores (pre_load, post_load, validates) atravessam Schema e fields."
+tests/test_decorators.py,TestPassOriginal,test_pass_original_single,133,1,integracao,"Hooks/decoradores (pre_load, post_load, validates) atravessam Schema e fields."
+tests/test_decorators.py,TestPassOriginal,test_pass_original_many,160,1,integracao,"Hooks/decoradores (pre_load, post_load, validates) atravessam Schema e fields."
+tests/test_decorators.py,,test_decorated_processor_inheritance,214,1,integracao,"Hooks/decoradores (pre_load, post_load, validates) atravessam Schema e fields."
+tests/test_decorators.py,TestValidatesDecorator,test_validates,260,1,integracao,"Hooks/decoradores (pre_load, post_load, validates) atravessam Schema e fields."
+tests/test_decorators.py,TestValidatesDecorator,test_validates_with_attribute,274,1,integracao,"Hooks/decoradores (pre_load, post_load, validates) atravessam Schema e fields."
+tests/test_decorators.py,TestValidatesDecorator,test_validates_decorator,289,1,integracao,"Hooks/decoradores (pre_load, post_load, validates) atravessam Schema e fields."
+tests/test_decorators.py,TestValidatesDecorator,test_field_not_present,330,1,integracao,"Hooks/decoradores (pre_load, post_load, validates) atravessam Schema e fields."
+tests/test_decorators.py,TestValidatesDecorator,test_precedence,341,1,integracao,"Hooks/decoradores (pre_load, post_load, validates) atravessam Schema e fields."
+tests/test_decorators.py,TestValidatesDecorator,test_validates_with_data_key,369,1,integracao,"Hooks/decoradores (pre_load, post_load, validates) atravessam Schema e fields."
+tests/test_decorators.py,TestValidatesDecorator,test_validates_accepts_multiple_fields,388,1,integracao,"Hooks/decoradores (pre_load, post_load, validates) atravessam Schema e fields."
+tests/test_decorators.py,TestValidatesSchemaDecorator,test_validator_nested_many_invalid_data,407,1,integracao,"Hooks/decoradores (pre_load, post_load, validates) atravessam Schema e fields."
+tests/test_decorators.py,TestValidatesSchemaDecorator,test_validator_nested_many_schema_error,421,1,integracao,"Hooks/decoradores (pre_load, post_load, validates) atravessam Schema e fields."
+tests/test_decorators.py,TestValidatesSchemaDecorator,test_validator_nested_many_field_error,439,1,integracao,"Hooks/decoradores (pre_load, post_load, validates) atravessam Schema e fields."
+tests/test_decorators.py,TestValidatesSchemaDecorator,test_validator_nested_many_pass_original_and_pass_collection,465,2,integracao,"Hooks/decoradores (pre_load, post_load, validates) atravessam Schema e fields."
+tests/test_decorators.py,TestValidatesSchemaDecorator,test_decorated_validators,488,1,integracao,"Hooks/decoradores (pre_load, post_load, validates) atravessam Schema e fields."
+tests/test_decorators.py,TestValidatesSchemaDecorator,test_multiple_validators,525,1,integracao,"Hooks/decoradores (pre_load, post_load, validates) atravessam Schema e fields."
+tests/test_decorators.py,TestValidatesSchemaDecorator,test_multiple_validators_merge_dict_errors,557,1,integracao,"Hooks/decoradores (pre_load, post_load, validates) atravessam Schema e fields."
+tests/test_decorators.py,TestValidatesSchemaDecorator,test_passing_original_data,587,1,integracao,"Hooks/decoradores (pre_load, post_load, validates) atravessam Schema e fields."
+tests/test_decorators.py,TestValidatesSchemaDecorator,test_allow_reporting_field_errors_in_schema_validator,622,1,integracao,"Hooks/decoradores (pre_load, post_load, validates) atravessam Schema e fields."
+tests/test_decorators.py,TestValidatesSchemaDecorator,test_allow_arbitrary_field_names_in_error,647,1,integracao,"Hooks/decoradores (pre_load, post_load, validates) atravessam Schema e fields."
+tests/test_decorators.py,TestValidatesSchemaDecorator,test_skip_on_field_errors,656,1,integracao,"Hooks/decoradores (pre_load, post_load, validates) atravessam Schema e fields."
+tests/test_decorators.py,TestValidatesSchemaDecorator,test_data_key_is_used_in_errors_dict,697,1,integracao,"Hooks/decoradores (pre_load, post_load, validates) atravessam Schema e fields."
+tests/test_decorators.py,,test_decorator_error_handling,725,1,integracao,"Hooks/decoradores (pre_load, post_load, validates) atravessam Schema e fields."
+tests/test_decorators.py,,test_decorator_error_handling_with_load,812,2,integracao,"Hooks/decoradores (pre_load, post_load, validates) atravessam Schema e fields."
+tests/test_decorators.py,,test_decorator_error_handling_with_load_dict_error,826,2,integracao,"Hooks/decoradores (pre_load, post_load, validates) atravessam Schema e fields."
+tests/test_decorators.py,,test_decorator_error_handling_with_dump,840,2,integracao,"Hooks/decoradores (pre_load, post_load, validates) atravessam Schema e fields."
+tests/test_decorators.py,,test_decorator_post_dump_with_nested_original_and_pass_collection,870,1,integracao,"Hooks/decoradores (pre_load, post_load, validates) atravessam Schema e fields."
+tests/test_decorators.py,,test_decorator_post_load_with_nested_original_and_pass_collection,904,1,integracao,"Hooks/decoradores (pre_load, post_load, validates) atravessam Schema e fields."
+tests/test_decorators.py,,test_load_processors_receive_unknown,936,6,integracao,"Hooks/decoradores (pre_load, post_load, validates) atravessam Schema e fields."
+tests/test_decorators.py,,test_post_load_method_that_appends_to_data,968,1,integracao,"Hooks/decoradores (pre_load, post_load, validates) atravessam Schema e fields."
+tests/test_deserialization.py,TestDeserializingNone,test_fields_allow_none_deserialize_to_none,51,23,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestDeserializingNone,test_fields_dont_allow_none_by_default,57,23,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestDeserializingNone,test_allow_none_is_true_if_missing_is_true,62,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestDeserializingNone,test_list_field_deserialize_none_to_none,67,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestDeserializingNone,test_tuple_field_deserialize_none_to_none,71,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestDeserializingNone,test_list_of_nested_allow_none_deserialize_none_to_none,75,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestDeserializingNone,test_list_of_nested_non_allow_none_deserialize_none_to_validation_error,79,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_float_field_deserialization,86,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_invalid_float_field_deserialization,92,5,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_float_field_overflow,98,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_integer_field_deserialization,104,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_strict_integer_field_deserialization,117,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_decimal_field_deserialization,130,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_decimal_field_with_places,154,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_decimal_field_with_places_and_rounding,175,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_decimal_field_deserialization_string,194,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_decimal_field_special_values,213,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_decimal_field_special_values_not_permitted,259,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_float_field_allow_nan,293,12,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_string_field_deserialization,314,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_boolean_field_deserialization,327,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_boolean_field_deserialization_with_custom_truthy_values,366,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_boolean_field_deserialization_with_custom_truthy_values_invalid,378,2,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_boolean_field_deserialization_with_empty_truthy,401,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_boolean_field_deserialization_with_custom_falsy_values,407,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_field_toggle_show_invalid_value_in_error_message,412,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_invalid_datetime_deserialization,451,11,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_custom_date_format_datetime_field_deserialization,456,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_rfc_datetime_field_deserialization,500,6,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_iso_datetime_field_deserialization,544,10,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_timestamp_field_deserialization,576,7,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_boolean_timestamp_field_deserialization,595,4,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_invalid_timestamp_field_deserialization,605,6,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_oversized_timestamp_field_deserialization,615,4,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_naive_datetime_with_timezone,657,6,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_aware_datetime_default_timezone,666,4,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_time_field_deserialization,672,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_invalid_time_field_deserialization,686,4,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_custom_time_format_time_field_deserialization,692,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_iso_time_field_deserialization,717,12,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_invalid_timedelta_precision,724,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_timedelta_field_deserialization,728,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_invalid_timedelta_field_deserialization,869,9,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_overflow_timedelta_field_deserialization,875,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_date_field_deserialization,882,2,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_invalid_date_field_deserialization,893,4,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_dict_field_deserialization,900,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_structured_dict_value_deserialization,912,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_structured_dict_key_deserialization,923,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_structured_dict_key_value_deserialization,931,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_url_field_deserialization,969,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_url_field_non_list_validators,981,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_relative_url_field_deserialization,986,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_url_field_schemes_argument,990,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_email_field_deserialization,998,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_email_field_non_list_validators,1011,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_function_field_deserialization_is_noop_by_default,1016,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_function_field_deserialization_with_callable,1022,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_function_field_deserialization_missing_with_length_validator,1026,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_function_field_passed_deserialize_only_is_load_only,1033,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_function_field_passed_deserialize_and_serialize_is_not_load_only,1037,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_uuid_field_deserialization,1043,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_invalid_uuid_deserialization,1061,4,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_ip_field_deserialization,1068,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_invalid_ip_deserialization,1084,6,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_ipv4_field_deserialization,1091,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_invalid_ipv4_deserialization,1109,6,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_ipv6_field_deserialization,1116,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_ipinterface_field_deserialization,1123,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_invalid_ipinterface_deserialization,1147,7,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_ipv4interface_field_deserialization,1154,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_invalid_ipv4interface_deserialization,1173,7,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_ipv6interface_field_deserialization,1180,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_invalid_ipv6interface_deserialization,1199,7,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_enum_field_by_symbol_deserialization,1206,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_enum_field_by_symbol_invalid_value,1210,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_enum_field_by_symbol_rejects_non_member_attributes,1218,3,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_enum_field_by_symbol_not_string,1225,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_enum_field_by_value_true_deserialization,1230,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_enum_field_by_value_field_deserialization,1236,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_enum_field_by_value_true_invalid_value,1244,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_enum_field_by_value_field_invalid_value,1255,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_enum_field_by_value_true_wrong_type,1271,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_enum_field_by_value_field_wrong_type,1282,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_enum_by_value_allow_none_default,1293,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_deserialization_function_must_be_callable,1297,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_method_field_deserialization_is_noop_by_default,1301,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_deserialization_method,1311,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_deserialization_method_must_be_a_method,1324,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_method_field_deserialize_only,1331,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_datetime_list_field_deserialization,1340,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_list_field_deserialize_invalid_item,1349,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_list_field_deserialize_multiple_invalid_items,1360,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_list_field_deserialize_value_that_is_not_a_list,1373,3,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_datetime_int_tuple_field_deserialization,1379,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_tuple_field_deserialize_invalid_item,1393,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_tuple_field_deserialize_multiple_invalid_items,1404,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_tuple_field_deserialize_value_that_is_not_a_collection,1421,3,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_tuple_field_deserialize_invalid_length,1427,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_constant_field_deserialization,1433,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_constant_is_always_included_in_deserialized_data,1437,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_constant_none_allows_none_value,1445,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_constant_with_required,1454,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_field_deserialization_with_user_validator_function,1462,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_field_deserialization_with_user_validator_that_raises_error_with_list,1470,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_field_deserialization_with_validator_with_nonascii_input,1482,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_field_deserialization_with_user_validators,1491,1,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestFieldDeserialization,test_fields_accept_internal_types,1555,19,unidade,Campo isolado de fields desserializado com entradas fixas e exceções esperadas.
+tests/test_deserialization.py,TestSchemaDeserialization,test_deserialize_to_dict,1578,1,integracao,Schema + fields + validação/erros; fluxo de load de ponta a ponta em processo.
+tests/test_deserialization.py,TestSchemaDeserialization,test_deserialize_with_missing_values,1584,1,integracao,Schema + fields + validação/erros; fluxo de load de ponta a ponta em processo.
+tests/test_deserialization.py,TestSchemaDeserialization,test_deserialize_many,1590,1,integracao,Schema + fields + validação/erros; fluxo de load de ponta a ponta em processo.
+tests/test_deserialization.py,TestSchemaDeserialization,test_exclude,1597,1,integracao,Schema + fields + validação/erros; fluxo de load de ponta a ponta em processo.
+tests/test_deserialization.py,TestSchemaDeserialization,test_nested_single_deserialization_to_dict,1603,1,integracao,Schema + fields + validação/erros; fluxo de load de ponta a ponta em processo.
+tests/test_deserialization.py,TestSchemaDeserialization,test_nested_list_deserialization_to_dict,1618,1,integracao,Schema + fields + validação/erros; fluxo de load de ponta a ponta em processo.
+tests/test_deserialization.py,TestSchemaDeserialization,test_nested_single_none_not_allowed,1636,1,integracao,Schema + fields + validação/erros; fluxo de load de ponta a ponta em processo.
+tests/test_deserialization.py,TestSchemaDeserialization,test_nested_many_non_not_allowed,1648,1,integracao,Schema + fields + validação/erros; fluxo de load de ponta a ponta em processo.
+tests/test_deserialization.py,TestSchemaDeserialization,test_nested_single_required_missing,1660,1,integracao,Schema + fields + validação/erros; fluxo de load de ponta a ponta em processo.
+tests/test_deserialization.py,TestSchemaDeserialization,test_nested_many_required_missing,1672,1,integracao,Schema + fields + validação/erros; fluxo de load de ponta a ponta em processo.
+tests/test_deserialization.py,TestSchemaDeserialization,test_nested_only_basestring,1684,1,integracao,Schema + fields + validação/erros; fluxo de load de ponta a ponta em processo.
+tests/test_deserialization.py,TestSchemaDeserialization,test_nested_only_basestring_with_list_data,1696,1,integracao,Schema + fields + validação/erros; fluxo de load de ponta a ponta em processo.
+tests/test_deserialization.py,TestSchemaDeserialization,test_nested_none_deserialization,1709,1,integracao,Schema + fields + validação/erros; fluxo de load de ponta a ponta em processo.
+tests/test_deserialization.py,TestSchemaDeserialization,test_deserialize_with_attribute_param,1719,1,integracao,Schema + fields + validação/erros; fluxo de load de ponta a ponta em processo.
+tests/test_deserialization.py,TestSchemaDeserialization,test_deserialize_with_attribute_param_symmetry,1730,1,integracao,Schema + fields + validação/erros; fluxo de load de ponta a ponta em processo.
+tests/test_deserialization.py,TestSchemaDeserialization,test_deserialize_with_attribute_param_error_returns_field_name_not_attribute_name,1741,1,integracao,Schema + fields + validação/erros; fluxo de load de ponta a ponta em processo.
+tests/test_deserialization.py,TestSchemaDeserialization,test_deserialize_with_attribute_param_error_returns_data_key_not_attribute_name,1754,1,integracao,Schema + fields + validação/erros; fluxo de load de ponta a ponta em processo.
+tests/test_deserialization.py,TestSchemaDeserialization,test_deserialize_with_data_key_param,1769,1,integracao,Schema + fields + validação/erros; fluxo de load de ponta a ponta em processo.
+tests/test_deserialization.py,TestSchemaDeserialization,test_deserialize_with_data_key_as_empty_string,1781,1,integracao,Schema + fields + validação/erros; fluxo de load de ponta a ponta em processo.
+tests/test_deserialization.py,TestSchemaDeserialization,test_deserialize_with_dump_only_param,1788,1,integracao,Schema + fields + validação/erros; fluxo de load de ponta a ponta em processo.
+tests/test_deserialization.py,TestSchemaDeserialization,test_deserialize_with_missing_param_value,1807,1,integracao,Schema + fields + validação/erros; fluxo de load de ponta a ponta em processo.
+tests/test_deserialization.py,TestSchemaDeserialization,test_deserialize_with_missing_param_callable,1819,1,integracao,Schema + fields + validação/erros; fluxo de load de ponta a ponta em processo.
+tests/test_deserialization.py,TestSchemaDeserialization,test_deserialize_with_missing_param_none,1831,1,integracao,Schema + fields + validação/erros; fluxo de load de ponta a ponta em processo.
+tests/test_deserialization.py,TestSchemaDeserialization,test_deserialization_raises_with_errors,1841,1,integracao,Schema + fields + validação/erros; fluxo de load de ponta a ponta em processo.
+tests/test_deserialization.py,TestSchemaDeserialization,test_deserialization_raises_with_errors_with_multiple_validators,1851,1,integracao,Schema + fields + validação/erros; fluxo de load de ponta a ponta em processo.
+tests/test_deserialization.py,TestSchemaDeserialization,test_deserialization_many_raises_errors,1861,1,integracao,Schema + fields + validação/erros; fluxo de load de ponta a ponta em processo.
+tests/test_deserialization.py,TestSchemaDeserialization,test_validation_errors_are_stored,1870,1,integracao,Schema + fields + validação/erros; fluxo de load de ponta a ponta em processo.
+tests/test_deserialization.py,TestSchemaDeserialization,test_multiple_errors_can_be_stored_for_a_field,1882,1,integracao,Schema + fields + validação/erros; fluxo de load de ponta a ponta em processo.
+tests/test_deserialization.py,TestSchemaDeserialization,test_multiple_errors_can_be_stored_for_an_email_field,1899,1,integracao,Schema + fields + validação/erros; fluxo de load de ponta a ponta em processo.
+tests/test_deserialization.py,TestSchemaDeserialization,test_multiple_errors_can_be_stored_for_a_url_field,1912,1,integracao,Schema + fields + validação/erros; fluxo de load de ponta a ponta em processo.
+tests/test_deserialization.py,TestSchemaDeserialization,test_required_value_only_passed_to_validators_if_provided,1925,1,integracao,Schema + fields + validação/erros; fluxo de load de ponta a ponta em processo.
+tests/test_deserialization.py,TestSchemaDeserialization,test_partial_deserialization,1937,2,integracao,Schema + fields + validação/erros; fluxo de load de ponta a ponta em processo.
+tests/test_deserialization.py,TestSchemaDeserialization,test_partial_fields_deserialization,1951,1,integracao,Schema + fields + validação/erros; fluxo de load de ponta a ponta em processo.
+tests/test_deserialization.py,TestSchemaDeserialization,test_partial_fields_validation,1976,1,integracao,Schema + fields + validação/erros; fluxo de load de ponta a ponta em processo.
+tests/test_deserialization.py,TestSchemaDeserialization,test_unknown_fields_deserialization,1992,1,integracao,Schema + fields + validação/erros; fluxo de load de ponta a ponta em processo.
+tests/test_deserialization.py,TestSchemaDeserialization,test_unknown_fields_deserialization_precedence,2037,1,integracao,Schema + fields + validação/erros; fluxo de load de ponta a ponta em processo.
+tests/test_deserialization.py,TestSchemaDeserialization,test_unknown_fields_deserialization_with_data_key,2059,1,integracao,Schema + fields + validação/erros; fluxo de load de ponta a ponta em processo.
+tests/test_deserialization.py,TestSchemaDeserialization,test_unknown_fields_deserialization_with_index_errors_false,2078,1,integracao,Schema + fields + validação/erros; fluxo de load de ponta a ponta em processo.
+tests/test_deserialization.py,TestSchemaDeserialization,test_dump_only_fields_considered_unknown,2095,1,integracao,Schema + fields + validação/erros; fluxo de load de ponta a ponta em processo.
+tests/test_deserialization.py,TestSchemaDeserialization,test_unknown_fields_do_not_unpack_dotted_names,2110,1,integracao,Schema + fields + validação/erros; fluxo de load de ponta a ponta em processo.
+tests/test_deserialization.py,TestValidation,test_integer_with_validator,2145,1,integracao,Schema + fields + validação/erros; fluxo de load de ponta a ponta em processo.
+tests/test_deserialization.py,TestValidation,test_integer_with_validators,2164,3,integracao,Schema + fields + validação/erros; fluxo de load de ponta a ponta em processo.
+tests/test_deserialization.py,TestValidation,test_float_with_validators,2182,3,integracao,Schema + fields + validação/erros; fluxo de load de ponta a ponta em processo.
+tests/test_deserialization.py,TestValidation,test_string_validator,2187,1,integracao,Schema + fields + validação/erros; fluxo de load de ponta a ponta em processo.
+tests/test_deserialization.py,TestValidation,test_function_validator,2193,1,integracao,Schema + fields + validação/erros; fluxo de load de ponta a ponta em processo.
+tests/test_deserialization.py,TestValidation,test_function_validators,2221,3,integracao,Schema + fields + validação/erros; fluxo de load de ponta a ponta em processo.
+tests/test_deserialization.py,TestValidation,test_method_validator,2226,1,integracao,Schema + fields + validação/erros; fluxo de load de ponta a ponta em processo.
+tests/test_deserialization.py,TestValidation,test_nested_data_is_stored_when_validation_fails,2240,1,integracao,Schema + fields + validação/erros; fluxo de load de ponta a ponta em processo.
+tests/test_deserialization.py,TestValidation,test_nested_partial_load,2264,1,integracao,Schema + fields + validação/erros; fluxo de load de ponta a ponta em processo.
+tests/test_deserialization.py,TestValidation,test_deeply_nested_partial_load,2284,1,integracao,Schema + fields + validação/erros; fluxo de load de ponta a ponta em processo.
+tests/test_deserialization.py,TestValidation,test_nested_partial_tuple,2308,1,integracao,Schema + fields + validação/erros; fluxo de load de ponta a ponta em processo.
+tests/test_deserialization.py,TestValidation,test_nested_partial_default,2324,1,integracao,Schema + fields + validação/erros; fluxo de load de ponta a ponta em processo.
+tests/test_deserialization.py,TestValidation,test_nested_partial_tuple_with_data_key,2339,1,integracao,Schema + fields + validação/erros; fluxo de load de ponta a ponta em processo.
+tests/test_deserialization.py,,test_required_field_failure,2361,23,integracao,Schema + fields + validação/erros; fluxo de load de ponta a ponta em processo.
+tests/test_deserialization.py,,test_required_message_can_be_changed,2380,3,integracao,Schema + fields + validação/erros; fluxo de load de ponta a ponta em processo.
+tests/test_deserialization.py,,test_deserialize_raises_exception_if_input_type_is_incorrect,2396,15,integracao,Schema + fields + validação/erros; fluxo de load de ponta a ponta em processo.
+tests/test_error_store.py,,test_missing_is_falsy,7,1,unidade,"ErrorStore isolado (merge_errors, armazenamento e limpeza de erros)."
+tests/test_error_store.py,TestMergeErrors,test_merging_none_and_string,17,1,unidade,"ErrorStore isolado (merge_errors, armazenamento e limpeza de erros)."
+tests/test_error_store.py,TestMergeErrors,test_merging_none_and_custom_error,20,1,unidade,"ErrorStore isolado (merge_errors, armazenamento e limpeza de erros)."
+tests/test_error_store.py,TestMergeErrors,test_merging_none_and_list,25,1,unidade,"ErrorStore isolado (merge_errors, armazenamento e limpeza de erros)."
+tests/test_error_store.py,TestMergeErrors,test_merging_none_and_dict,28,1,unidade,"ErrorStore isolado (merge_errors, armazenamento e limpeza de erros)."
+tests/test_error_store.py,TestMergeErrors,test_merging_string_and_none,31,1,unidade,"ErrorStore isolado (merge_errors, armazenamento e limpeza de erros)."
+tests/test_error_store.py,TestMergeErrors,test_merging_custom_error_and_none,34,1,unidade,"ErrorStore isolado (merge_errors, armazenamento e limpeza de erros)."
+tests/test_error_store.py,TestMergeErrors,test_merging_list_and_none,39,1,unidade,"ErrorStore isolado (merge_errors, armazenamento e limpeza de erros)."
+tests/test_error_store.py,TestMergeErrors,test_merging_dict_and_none,42,1,unidade,"ErrorStore isolado (merge_errors, armazenamento e limpeza de erros)."
+tests/test_error_store.py,TestMergeErrors,test_merging_string_and_string,45,1,unidade,"ErrorStore isolado (merge_errors, armazenamento e limpeza de erros)."
+tests/test_error_store.py,TestMergeErrors,test_merging_custom_error_and_string,48,1,unidade,"ErrorStore isolado (merge_errors, armazenamento e limpeza de erros)."
+tests/test_error_store.py,TestMergeErrors,test_merging_string_and_custom_error,53,1,unidade,"ErrorStore isolado (merge_errors, armazenamento e limpeza de erros)."
+tests/test_error_store.py,TestMergeErrors,test_merging_custom_error_and_custom_error,58,1,unidade,"ErrorStore isolado (merge_errors, armazenamento e limpeza de erros)."
+tests/test_error_store.py,TestMergeErrors,test_merging_string_and_list,63,1,unidade,"ErrorStore isolado (merge_errors, armazenamento e limpeza de erros)."
+tests/test_error_store.py,TestMergeErrors,test_merging_string_and_dict,66,1,unidade,"ErrorStore isolado (merge_errors, armazenamento e limpeza de erros)."
+tests/test_error_store.py,TestMergeErrors,test_merging_string_and_dict_with_schema_error,72,1,unidade,"ErrorStore isolado (merge_errors, armazenamento e limpeza de erros)."
+tests/test_error_store.py,TestMergeErrors,test_merging_custom_error_and_list,78,1,unidade,"ErrorStore isolado (merge_errors, armazenamento e limpeza de erros)."
+tests/test_error_store.py,TestMergeErrors,test_merging_custom_error_and_dict,83,1,unidade,"ErrorStore isolado (merge_errors, armazenamento e limpeza de erros)."
+tests/test_error_store.py,TestMergeErrors,test_merging_custom_error_and_dict_with_schema_error,89,1,unidade,"ErrorStore isolado (merge_errors, armazenamento e limpeza de erros)."
+tests/test_error_store.py,TestMergeErrors,test_merging_list_and_string,97,1,unidade,"ErrorStore isolado (merge_errors, armazenamento e limpeza de erros)."
+tests/test_error_store.py,TestMergeErrors,test_merging_list_and_custom_error,100,1,unidade,"ErrorStore isolado (merge_errors, armazenamento e limpeza de erros)."
+tests/test_error_store.py,TestMergeErrors,test_merging_list_and_list,105,1,unidade,"ErrorStore isolado (merge_errors, armazenamento e limpeza de erros)."
+tests/test_error_store.py,TestMergeErrors,test_merging_list_and_dict,108,1,unidade,"ErrorStore isolado (merge_errors, armazenamento e limpeza de erros)."
+tests/test_error_store.py,TestMergeErrors,test_merging_list_and_dict_with_schema_error,114,1,unidade,"ErrorStore isolado (merge_errors, armazenamento e limpeza de erros)."
+tests/test_error_store.py,TestMergeErrors,test_merging_dict_and_string,120,1,unidade,"ErrorStore isolado (merge_errors, armazenamento e limpeza de erros)."
+tests/test_error_store.py,TestMergeErrors,test_merging_dict_and_custom_error,126,1,unidade,"ErrorStore isolado (merge_errors, armazenamento e limpeza de erros)."
+tests/test_error_store.py,TestMergeErrors,test_merging_dict_and_list,132,1,unidade,"ErrorStore isolado (merge_errors, armazenamento e limpeza de erros)."
+tests/test_error_store.py,TestMergeErrors,test_merging_dict_and_dict,138,1,unidade,"ErrorStore isolado (merge_errors, armazenamento e limpeza de erros)."
+tests/test_error_store.py,TestMergeErrors,test_deep_merging_dicts,148,1,unidade,"ErrorStore isolado (merge_errors, armazenamento e limpeza de erros)."
+tests/test_error_store.py,TestMergeErrors,test_list_not_changed,153,1,unidade,"ErrorStore isolado (merge_errors, armazenamento e limpeza de erros)."
+tests/test_error_store.py,TestMergeErrors,test_dict_not_changed,161,1,unidade,"ErrorStore isolado (merge_errors, armazenamento e limpeza de erros)."
+tests/test_exceptions.py,TestValidationError,test_stores_message_in_list,7,1,unidade,Comportamento de ValidationError isolado (mensagens e normalização).
+tests/test_exceptions.py,TestValidationError,test_can_pass_list_of_messages,11,1,unidade,Comportamento de ValidationError isolado (mensagens e normalização).
+tests/test_exceptions.py,TestValidationError,test_stores_dictionaries,15,1,unidade,Comportamento de ValidationError isolado (mensagens e normalização).
+tests/test_exceptions.py,TestValidationError,test_can_store_field_name,20,1,unidade,Comportamento de ValidationError isolado (mensagens e normalização).
+tests/test_exceptions.py,TestValidationError,test_str,24,1,unidade,Comportamento de ValidationError isolado (mensagens e normalização).
+tests/test_exceptions.py,TestValidationError,test_stores_dictionaries_in_messages_dict,31,1,unidade,Comportamento de ValidationError isolado (mensagens e normalização).
+tests/test_exceptions.py,TestValidationError,test_messages_dict_type_error_on_badval,36,1,unidade,Comportamento de ValidationError isolado (mensagens e normalização).
+tests/test_fields.py,,test_field_aliases,26,4,unidade,"Campo de fields testado isoladamente (serialização, desserialização, metadados ou erros)."
+tests/test_fields.py,TestAbstractBaseFields,test_number_cannot_be_instantiated,31,1,unidade,Criação e instanciação das classes-base abstratas de fields.
+tests/test_fields.py,TestAbstractBaseFields,test_mapping_cannot_be_instantiated,35,1,unidade,Criação e instanciação das classes-base abstratas de fields.
+tests/test_fields.py,TestAbstractBaseFields,test_custom_number_subclass,40,1,unidade,Criação e instanciação das classes-base abstratas de fields.
+tests/test_fields.py,TestAbstractBaseFields,test_custom_mapping_subclass,47,1,unidade,Criação e instanciação das classes-base abstratas de fields.
+tests/test_fields.py,TestField,test_repr,56,1,unidade,"Campo de fields testado isoladamente (serialização, desserialização, metadados ou erros)."
+tests/test_fields.py,TestField,test_error_raised_if_uncallable_validator_passed,69,1,unidade,"Campo de fields testado isoladamente (serialização, desserialização, metadados ou erros)."
+tests/test_fields.py,TestField,test_error_raised_if_missing_is_set_on_required_field,73,1,unidade,"Campo de fields testado isoladamente (serialização, desserialização, metadados ou erros)."
+tests/test_fields.py,TestField,test_custom_field_receives_attr_and_obj,79,1,unidade,"Campo de fields testado isoladamente (serialização, desserialização, metadados ou erros)."
+tests/test_fields.py,TestField,test_custom_field_receives_data_key_if_set,92,1,unidade,"Campo de fields testado isoladamente (serialização, desserialização, metadados ou erros)."
+tests/test_fields.py,TestField,test_custom_field_follows_data_key_if_set,105,1,unidade,"Campo de fields testado isoladamente (serialização, desserialização, metadados ou erros)."
+tests/test_fields.py,TestParentAndName,test_simple_field_parent_and_name,130,1,unidade,"Campo de fields testado isoladamente (serialização, desserialização, metadados ou erros)."
+tests/test_fields.py,TestParentAndName,test_unbound_field_root_returns_none,137,1,unidade,"Campo de fields testado isoladamente (serialização, desserialização, metadados ou erros)."
+tests/test_fields.py,TestParentAndName,test_list_field_inner_parent_and_name,147,1,unidade,"Campo de fields testado isoladamente (serialização, desserialização, metadados ou erros)."
+tests/test_fields.py,TestParentAndName,test_tuple_field_inner_parent_and_name,151,1,unidade,"Campo de fields testado isoladamente (serialização, desserialização, metadados ou erros)."
+tests/test_fields.py,TestParentAndName,test_mapping_field_inner_parent_and_name,156,1,unidade,"Campo de fields testado isoladamente (serialização, desserialização, metadados ou erros)."
+tests/test_fields.py,TestParentAndName,test_simple_field_root,162,1,unidade,"Campo de fields testado isoladamente (serialização, desserialização, metadados ou erros)."
+tests/test_fields.py,TestParentAndName,test_list_field_inner_root,166,1,unidade,"Campo de fields testado isoladamente (serialização, desserialização, metadados ou erros)."
+tests/test_fields.py,TestParentAndName,test_tuple_field_inner_root,169,1,unidade,"Campo de fields testado isoladamente (serialização, desserialização, metadados ou erros)."
+tests/test_fields.py,TestParentAndName,test_list_root_inheritance,173,1,unidade,"Campo de fields testado isoladamente (serialização, desserialização, metadados ou erros)."
+tests/test_fields.py,TestParentAndName,test_dict_root_inheritance,187,1,unidade,"Campo de fields testado isoladamente (serialização, desserialização, metadados ou erros)."
+tests/test_fields.py,TestParentAndName,test_datetime_list_inner_format,212,1,unidade,"Campo de fields testado isoladamente (serialização, desserialização, metadados ou erros)."
+tests/test_fields.py,TestParentAndName,test_field_named_parent_has_root,230,1,unidade,"Campo de fields testado isoladamente (serialização, desserialização, metadados ou erros)."
+tests/test_fields.py,TestMetadata,test_extra_metadata_may_be_added_to_field,240,23,unidade,"Campo de fields testado isoladamente (serialização, desserialização, metadados ou erros)."
+tests/test_fields.py,TestErrorMessages,test_default_error_messages_get_merged_with_parent_error_messages_cstm_msg,261,1,unidade,"Campo de fields testado isoladamente (serialização, desserialização, metadados ou erros)."
+tests/test_fields.py,TestErrorMessages,test_default_error_messages_get_merged_with_parent_error_messages,268,1,unidade,"Campo de fields testado isoladamente (serialização, desserialização, metadados ou erros)."
+tests/test_fields.py,TestErrorMessages,test_make_error,273,4,unidade,"Campo de fields testado isoladamente (serialização, desserialização, metadados ou erros)."
+tests/test_fields.py,TestErrorMessages,test_make_error_key_doesnt_exist,279,1,unidade,"Campo de fields testado isoladamente (serialização, desserialização, metadados ou erros)."
+tests/test_fields.py,TestNestedField,test_nested_only_and_exclude_as_string,288,2,unidade,Campo Nested/List/Tuple/Dict isolado; Schema mínimo apenas como apoio.
+tests/test_fields.py,TestNestedField,test_nested_instantiation_from_dict,299,2,unidade,Campo Nested/List/Tuple/Dict isolado; Schema mínimo apenas como apoio.
+tests/test_fields.py,TestNestedField,test_nested_unknown_override,313,12,unidade,Campo Nested/List/Tuple/Dict isolado; Schema mínimo apenas como apoio.
+tests/test_fields.py,TestNestedField,test_nested_schema_only_and_exclude,336,2,unidade,Campo Nested/List/Tuple/Dict isolado; Schema mínimo apenas como apoio.
+tests/test_fields.py,TestPluckFiekd,test_pluck_empty_data_key,354,2,unidade,"Campo de fields testado isoladamente (serialização, desserialização, metadados ou erros)."
+tests/test_fields.py,TestListNested,test_list_nested_only_exclude_dump_only_load_only_propagated_to_nested,370,4,unidade,Campo Nested/List/Tuple/Dict isolado; Schema mínimo apenas como apoio.
+tests/test_fields.py,TestListNested,test_list_nested_class_only_and_exclude_merged_with_nested,393,2,unidade,Campo Nested/List/Tuple/Dict isolado; Schema mínimo apenas como apoio.
+tests/test_fields.py,TestListNested,test_list_nested_class_multiple_dumps,412,1,unidade,Campo Nested/List/Tuple/Dict isolado; Schema mínimo apenas como apoio.
+tests/test_fields.py,TestListNested,test_list_nested_instance_only_and_exclude_merged_with_nested,436,2,unidade,Campo Nested/List/Tuple/Dict isolado; Schema mínimo apenas como apoio.
+tests/test_fields.py,TestListNested,test_list_nested_instance_multiple_dumps,456,1,unidade,Campo Nested/List/Tuple/Dict isolado; Schema mínimo apenas como apoio.
+tests/test_fields.py,TestListNested,test_list_nested_lambda_only_and_exclude_merged_with_nested,480,2,unidade,Campo Nested/List/Tuple/Dict isolado; Schema mínimo apenas como apoio.
+tests/test_fields.py,TestListNested,test_list_nested_partial_propagated_to_nested,502,1,unidade,Campo Nested/List/Tuple/Dict isolado; Schema mínimo apenas como apoio.
+tests/test_fields.py,TestTupleNested,test_tuple_nested_only_exclude_dump_only_load_only_propagated_to_nested,533,2,unidade,Campo Nested/List/Tuple/Dict isolado; Schema mínimo apenas como apoio.
+tests/test_fields.py,TestTupleNested,test_tuple_nested_partial_propagated_to_nested,552,1,unidade,Campo Nested/List/Tuple/Dict isolado; Schema mínimo apenas como apoio.
+tests/test_fields.py,TestDictNested,test_dict_nested_only_exclude_dump_only_load_only_propagated_to_nested,583,4,unidade,Campo Nested/List/Tuple/Dict isolado; Schema mínimo apenas como apoio.
+tests/test_fields.py,TestDictNested,test_dict_nested_only_and_exclude_merged_with_nested,603,2,unidade,Campo Nested/List/Tuple/Dict isolado; Schema mínimo apenas como apoio.
+tests/test_fields.py,TestDictNested,test_dict_nested_partial_propagated_to_nested,619,1,unidade,Campo Nested/List/Tuple/Dict isolado; Schema mínimo apenas como apoio.
+tests/test_fields.py,TestFieldPreAndPostLoad,test_field_pre_load,653,1,unidade,Callbacks pre_load/post_load do campo isolado; Schema mínimo apenas como apoio.
+tests/test_fields.py,TestFieldPreAndPostLoad,test_field_pre_load_multiple,661,1,unidade,Callbacks pre_load/post_load do campo isolado; Schema mínimo apenas como apoio.
+tests/test_fields.py,TestFieldPreAndPostLoad,test_field_post_load,675,1,unidade,Callbacks pre_load/post_load do campo isolado; Schema mínimo apenas como apoio.
+tests/test_fields.py,TestFieldPreAndPostLoad,test_field_post_load_multiple,683,1,unidade,Callbacks pre_load/post_load do campo isolado; Schema mínimo apenas como apoio.
+tests/test_fields.py,TestFieldPreAndPostLoad,test_field_pre_and_post_load,697,1,unidade,Callbacks pre_load/post_load do campo isolado; Schema mínimo apenas como apoio.
+tests/test_fields.py,TestFieldPreAndPostLoad,test_field_pre_load_validation_error,708,1,unidade,Callbacks pre_load/post_load do campo isolado; Schema mínimo apenas como apoio.
+tests/test_fields.py,TestFieldPreAndPostLoad,test_field_post_load_validation_error,720,1,unidade,Callbacks pre_load/post_load do campo isolado; Schema mínimo apenas como apoio.
+tests/test_fields.py,TestFieldPreAndPostLoad,test_field_pre_load_none,732,1,unidade,Callbacks pre_load/post_load do campo isolado; Schema mínimo apenas como apoio.
+tests/test_fields.py,TestFieldPreAndPostLoad,test_field_post_load_not_called_with_none_input_when_not_allowed,745,1,unidade,Callbacks pre_load/post_load do campo isolado; Schema mínimo apenas como apoio.
+tests/test_fields.py,TestFieldPreAndPostLoad,test_invalid_type_passed_to_pre_load,759,1,unidade,Callbacks pre_load/post_load do campo isolado; Schema mínimo apenas como apoio.
+tests/test_fields.py,TestFieldPreAndPostLoad,test_invalid_type_passed_to_post_load,766,1,unidade,Callbacks pre_load/post_load do campo isolado; Schema mínimo apenas como apoio.
+tests/test_options.py,TestFieldOrdering,test_declared_field_order_is_maintained_on_dump,21,1,unidade,"Opções do Schema (ordem de campos, include, many) em schemas mínimos; configuração sem fluxo completo."
+tests/test_options.py,TestFieldOrdering,test_declared_field_order_is_maintained_on_load,35,1,unidade,"Opções do Schema (ordem de campos, include, many) em schemas mínimos; configuração sem fluxo completo."
+tests/test_options.py,TestFieldOrdering,test_nested_field_order_with_only_arg_is_maintained_on_dump,49,1,unidade,"Opções do Schema (ordem de campos, include, many) em schemas mínimos; configuração sem fluxo completo."
+tests/test_options.py,TestFieldOrdering,test_nested_field_order_with_only_arg_is_maintained_on_load,64,1,unidade,"Opções do Schema (ordem de campos, include, many) em schemas mínimos; configuração sem fluxo completo."
+tests/test_options.py,TestFieldOrdering,test_nested_field_order_with_exclude_arg_is_maintained,91,1,unidade,"Opções do Schema (ordem de campos, include, many) em schemas mínimos; configuração sem fluxo completo."
+tests/test_options.py,TestIncludeOption,test_fields_are_added,109,1,unidade,"Opções do Schema (ordem de campos, include, many) em schemas mínimos; configuração sem fluxo completo."
+tests/test_options.py,TestIncludeOption,test_included_fields_ordered_after_declared_fields,115,1,unidade,"Opções do Schema (ordem de campos, include, many) em schemas mínimos; configuração sem fluxo completo."
+tests/test_options.py,TestIncludeOption,test_added_fields_are_inherited,142,1,unidade,"Opções do Schema (ordem de campos, include, many) em schemas mínimos; configuração sem fluxo completo."
+tests/test_options.py,TestManyOption,test_many_by_default,159,1,unidade,"Opções do Schema (ordem de campos, include, many) em schemas mínimos; configuração sem fluxo completo."
+tests/test_options.py,TestManyOption,test_explicit_single,163,1,unidade,"Opções do Schema (ordem de campos, include, many) em schemas mínimos; configuração sem fluxo completo."
+tests/test_registry.py,,test_serializer_has_class_registry,7,1,unidade,"Registro de classes em class_registry e resolução de nomes, sem I/O."
+tests/test_registry.py,,test_register_class_meta_option,22,1,unidade,"Registro de classes em class_registry e resolução de nomes, sem I/O."
+tests/test_registry.py,,test_serializer_class_registry_register_same_classname_different_module,54,1,unidade,"Registro de classes em class_registry e resolução de nomes, sem I/O."
+tests/test_registry.py,,test_serializer_class_registry_override_if_same_classname_same_module,90,1,unidade,"Registro de classes em class_registry e resolução de nomes, sem I/O."
+tests/test_registry.py,,test_two_way_nesting,156,1,unidade,"Registro de classes em class_registry e resolução de nomes, sem I/O."
+tests/test_registry.py,,test_nesting_with_class_name_many,167,1,unidade,"Registro de classes em class_registry e resolução de nomes, sem I/O."
+tests/test_registry.py,,test_invalid_class_name_in_nested_field_raises_error,176,1,unidade,"Registro de classes em class_registry e resolução de nomes, sem I/O."
+tests/test_registry.py,,test_multiple_classes_with_same_name_raises_error,190,1,unidade,"Registro de classes em class_registry e resolução de nomes, sem I/O."
+tests/test_registry.py,,test_multiple_classes_with_all,205,1,unidade,"Registro de classes em class_registry e resolução de nomes, sem I/O."
+tests/test_registry.py,,test_can_use_full_module_path_to_class,213,1,unidade,"Registro de classes em class_registry e resolução de nomes, sem I/O."
+tests/test_schema.py,,test_serializing_basic_object,44,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_serializer_dump,52,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_load_resets_errors,58,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_load_validation_error_stores_input_data_and_valid_data,75,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_load_resets_error_fields,101,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_errored_fields_do_not_appear_in_output,118,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_load_many_stores_error_indices,140,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_dump_many,155,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_multiple_errors_can_be_stored_for_a_given_index,163,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_dump_returns_a_dict,179,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_dumps_returns_a_string,185,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_dumping_single_object_with_collection_schema,191,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_loading_single_object_with_collection_schema,198,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_dumps_many,206,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_load_returns_an_object,215,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_load_many,221,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_load_invalid_input_type,231,8,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_load_many_invalid_input_type,243,8,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_load_many_empty_collection,254,2,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_load_many_in_nested_invalid_input_type,262,7,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_load_many_in_nested_empty_collection,280,2,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_loads_returns_a_user,291,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_loads_many,297,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_loads_deserializes_from_json,306,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_serializing_none,315,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_default_many_symmetry,325,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_on_bind_field_hook,336,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_nested_on_bind_field_hook,348,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,TestValidate,test_validate_raises_with_errors_dict,366,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,TestValidate,test_validate_many,377,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,TestValidate,test_validate_many_doesnt_store_index_if_index_errors_option_is_false,387,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,TestValidate,test_validate,403,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,TestValidate,test_validate_required,408,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_fields_are_not_copies,418,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_dumps_returns_json,424,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_naive_datetime_field,433,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_datetime_formatted_field,438,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_datetime_iso_field,443,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_tz_datetime_field,447,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_class_variable,453,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_serialize_many,457,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_inheriting_schema,467,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_custom_field,476,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_url_field,480,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_relative_url_field,484,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_stores_invalid_url_error,489,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_email_field,499,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_stored_invalid_email,505,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_integer_field,514,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_as_string,521,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_method_field,528,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_function_field,534,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_fields_must_be_declared_as_instances,538,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_bind_field_does_not_swallow_typeerror,548,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_serializing_generator,559,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_serializing_empty_list_returns_empty_list,567,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_serializing_dict,571,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_exclude_in_init,584,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_only_in_init,591,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_invalid_only_param,598,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_can_serialize_uuid,603,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_can_serialize_time,607,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_render_module,612,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_custom_error_message,625,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_custom_unknown_error_message,641,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_custom_type_error_message,656,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_custom_type_error_message_with_many,671,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_custom_error_messages_with_inheritance,686,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_load_errors_with_many,720,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_error_raised_if_fields_option_is_not_list,739,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_nested_custom_set_in_exclude_reusing_schema,749,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_nested_only,777,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_nested_only_inheritance,800,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_nested_only_empty_inheritance,823,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_nested_exclude,846,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_nested_exclude_inheritance,869,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_nested_only_and_exclude,892,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_nested_only_then_exclude_inheritance,915,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_nested_exclude_then_only_inheritance,938,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_nested_exclude_and_only_inheritance,961,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_nested_instance_many,993,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_nested_many_should_override_schema_many_case1,1015,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_nested_many_should_override_schema_many_case2,1037,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_nested_instance_only,1059,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_nested_instance_exclude,1076,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_meta_nested_exclude,1093,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_nested_custom_set_not_implementing_getitem,1132,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_deeply_nested_only_and_exclude,1186,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_nested_lambda,1221,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_data_key_collision,1271,3,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_attribute_collision,1286,3,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,TestDeeplyNestedLoadOnly,test_load_only,1351,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,TestDeeplyNestedLoadOnly,test_dump_only,1365,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,TestDeeplyNestedListLoadOnly,test_load_only,1414,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,TestDeeplyNestedListLoadOnly,test_dump_only,1424,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_nested_constructor_only_and_exclude,1435,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_only_and_exclude,1469,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_invalid_only_and_exclude_with_fields,1482,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_exclude_invalid_attribute,1497,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_only_bounded_by_fields,1505,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_only_bounded_by_additional,1514,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_only_empty,1523,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_only_and_exclude_as_string,1532,2,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_nested_with_sets,1540,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_meta_field_not_on_obj_raises_attribute_error,1557,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_exclude_fields,1567,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_fields_option_must_be_list_or_tuple,1574,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_exclude_option_must_be_list_or_tuple,1582,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_datetimeformat_option,1590,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_dateformat_option,1606,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_timeformat_option,1622,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_default_dateformat,1638,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,MySchema,test_load_with_custom_error_handler,1660,0,integracao,Schema + fields + handler de erro; NÃO coletado pelo pytest: classe MySchema não segue o padrão Test*.
+tests/test_schema.py,MySchema,test_load_with_custom_error_handler_and_partially_valid_data,1677,0,integracao,Schema + fields + handler de erro; NÃO coletado pelo pytest: classe MySchema não segue o padrão Test*.
+tests/test_schema.py,MySchema,test_custom_error_handler_with_validates_decorator,1695,0,integracao,Schema + fields + handler de erro; NÃO coletado pelo pytest: classe MySchema não segue o padrão Test*.
+tests/test_schema.py,MySchema,test_custom_error_handler_with_validates_schema_decorator,1717,0,integracao,Schema + fields + handler de erro; NÃO coletado pelo pytest: classe MySchema não segue o padrão Test*.
+tests/test_schema.py,MySchema,test_validate_with_custom_error_handler,1737,0,integracao,Schema + fields + handler de erro; NÃO coletado pelo pytest: classe MySchema não segue o padrão Test*.
+tests/test_schema.py,TestFieldValidation,test_errors_are_cleared_after_loading_collection,1743,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,TestFieldValidation,test_raises_error_with_list,1761,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,TestFieldValidation,test_raises_error_with_dict,1773,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,TestFieldValidation,test_ignored_if_not_in_only,1784,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_schema_repr,1802,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,TestNestedSchema,test_nested_many_with_missing_attribute,1829,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,TestNestedSchema,test_nested_with_attribute_none,1839,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,TestNestedSchema,test_nested_field_does_not_validate_required,1857,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,TestNestedSchema,test_nested_none,1864,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,TestNestedSchema,test_nested,1872,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,TestNestedSchema,test_nested_many_fields,1884,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,TestNestedSchema,test_nested_only,1889,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,TestNestedSchema,test_exclude,1896,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,TestNestedSchema,test_list_field,1900,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,TestNestedSchema,test_nested_load_many,1904,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,TestNestedSchema,test_nested_errors,1918,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,TestNestedSchema,test_nested_method_field,1930,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,TestNestedSchema,test_nested_function_field,1935,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,TestNestedSchema,test_nested_fields_must_be_passed_a_serializer,1941,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,TestNestedSchema,test_invalid_type_passed_to_nested_field,1949,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,TestNestedSchema,test_all_errors_on_many_nested_field_with_validates_decorator,1976,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,TestNestedSchema,test_nested_unknown_validation,1995,4,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,TestPluckSchema,test_pluck,2018,2,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,TestPluckSchema,test_pluck_none,2029,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,TestPluckSchema,test_pluck_with_data_key,2044,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,TestSelfReference,test_nesting_schema_by_passing_lambda,2073,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,TestSelfReference,test_nesting_schema_by_passing_class_name,2086,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,TestSelfReference,test_nesting_within_itself_exclude,2097,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,TestSelfReference,test_nested_self_with_only_param,2109,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,TestSelfReference,test_multiple_pluck_self_lambda,2119,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,TestSelfReference,test_nested_self_many_lambda,2136,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,TestSelfReference,test_nested_self_list,2150,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_serialization_with_required_field,2169,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_deserialization_with_required_field,2174,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_deserialization_with_required_field_and_custom_validator,2185,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_serializer_can_specify_nested_object_as_attribute,2210,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,TestFieldInheritance,test_inherit_fields_from_schema_subclass,2220,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,TestFieldInheritance,test_inherit_fields_from_non_schema_subclass,2234,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,TestFieldInheritance,test_inheritance_follows_mro,2252,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,TestGetAttribute,test_get_attribute_is_used,2282,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,TestGetAttribute,test_get_attribute_with_many,2300,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,TestRequiredFields,test_required_string_field_missing,2344,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,TestRequiredFields,test_required_string_field_failure,2349,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,TestRequiredFields,test_allow_none_param,2354,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,TestRequiredFields,test_allow_none_custom_message,2366,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,TestDefaults,test_missing_inputs_are_excluded_from_dump_output,2402,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,TestDefaults,test_none_is_serialized_to_none,2417,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,TestDefaults,test_default_and_value_missing,2425,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,TestDefaults,test_loading_none,2432,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,TestDefaults,test_missing_inputs_are_excluded_from_load_output,2437,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,TestLoadOnly,test_load_only,2475,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,TestLoadOnly,test_dump_only,2481,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,TestLoadOnly,test_url_field_requre_tld_false,2488,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,TestFromDict,test_generates_schema,2499,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,TestFromDict,test_name,2503,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,TestFromDict,test_generated_schemas_are_not_registered,2511,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,TestFromDict,test_meta_options_are_applied,2521,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_class_registry_returns_schema_type,2531,1,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_schema.py,,test_set_dict_class,2542,2,integracao,"Schema orquestra fields, validadores, hooks e contexto; fluxo completo de dump/load em processo."
+tests/test_serialization.py,TestFieldSerialization,test_function_field_passed_func,44,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_function_field_passed_serialize_only_is_dump_only,48,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_function_field_passed_deserialize_and_serialize_is_not_dump_only,52,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_function_field_passed_serialize,58,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_function_field_does_not_swallow_attribute_error,63,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_serialize_with_load_only_param,71,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_function_field_load_only,90,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_function_field_passed_uncallable_object,94,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_integer_field,98,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_integer_as_string_field,102,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_integer_field_default,106,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_integer_field_default_set_to_none,113,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_uuid_field,118,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_ip_address_field,127,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_ipv4_address_field,147,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_ipv6_address_field,158,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_ip_interface_field,174,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_ipv4_interface_field,199,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_ipv6_interface_field,210,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_enum_field_by_symbol_serialization,231,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_enum_field_by_value_true_serialization,236,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_enum_field_by_value_field_serialization,245,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_decimal_field,256,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_decimal_field_string,289,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_decimal_field_special_values,322,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_decimal_field_special_values_not_permitted,382,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_decimal_field_fixed_point_representation,392,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_email_field_serialize_none,414,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_dict_field_serialize_none,419,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_dict_field_serialize,424,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_dict_field_serialize_ordereddict,433,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_structured_dict_value_serialize,440,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_structured_dict_key_serialize,445,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_structured_dict_key_value_serialize,450,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_url_field_serialize_none,455,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_method_field_with_method_missing,460,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_method_field_passed_serialize_only_is_dump_only,467,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_method_field_passed_deserialize_only_is_load_only,472,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_method_field_with_uncallable_attribute,477,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_method_field_does_not_swallow_attribute_error,486,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_method_with_no_serialize_is_missing,496,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_serialize_with_data_key_param,502,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_serialize_with_data_key_as_empty_string,511,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_serialize_with_attribute_and_data_key_uses_data_key,518,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_datetime_field_rfc822,548,6,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_datetime_field_timestamp,580,7,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_datetime_field_iso8601,603,12,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_datetime_field_format,611,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_string_field,616,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_string_field_default_to_empty_string,624,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_time_field,628,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_time_field_iso8601,645,9,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_time_field_format,653,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_date_field,658,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_timedelta_field,665,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_datetime_list_field,793,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_list_field_serialize_none_returns_none,799,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_list_field_work_with_generator_single_value,804,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_list_field_work_with_generators_multiple_values,813,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_list_field_work_with_generators_empty_generator_returns_none_for_every_non_returning_yield_statement,822,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_list_field_work_with_set,836,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_list_field_work_with_custom_class_with_iterator_protocol,846,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_bad_list_field,863,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_datetime_integer_tuple_field,876,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_tuple_field_serialize_none_returns_none,883,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_bad_tuple_field,888,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_serialize_does_not_apply_validators,903,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_constant_field_serialization,908,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_constant_is_always_included_in_serialized_data,912,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_constant_field_serialize_when_omitted,920,1,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestFieldSerialization,test_all_fields_serialize_none_to_none,928,23,unidade,Campo isolado de fields serializado/desserializado sem orquestração de Schema.
+tests/test_serialization.py,TestSchemaSerialization,test_serialize_with_missing_param_value,935,1,integracao,Schema real orquestra fields no dump/load; fluxo de serialização de ponta a ponta em processo.
+tests/test_serialization.py,TestSchemaSerialization,test_serialize_with_missing_param_callable,945,1,integracao,Schema real orquestra fields no dump/load; fluxo de serialização de ponta a ponta em processo.
+tests/test_serialization.py,,test_serializing_named_tuple,956,1,integracao,Schema real orquestra fields no dump/load; fluxo de serialização de ponta a ponta em processo.
+tests/test_serialization.py,,test_serializing_named_tuple_with_meta,964,1,integracao,Schema real orquestra fields no dump/load; fluxo de serialização de ponta a ponta em processo.
+tests/test_serialization.py,,test_serializing_slice,976,1,integracao,Schema real orquestra fields no dump/load; fluxo de serialização de ponta a ponta em processo.
+tests/test_serialization.py,,test_nested_field_many_serializing_generator,988,1,integracao,Schema real orquestra fields no dump/load; fluxo de serialização de ponta a ponta em processo.
+tests/test_utils.py,,test_missing_singleton_copy,12,1,unidade,Funções utilitárias puras de utils com entradas fixas.
+tests/test_utils.py,,test_get_value_from_object,37,4,unidade,Funções utilitárias puras de utils com entradas fixas.
+tests/test_utils.py,,test_get_value_from_namedtuple_with_default,42,1,unidade,Funções utilitárias puras de utils com entradas fixas.
+tests/test_utils.py,,test_get_value_for_nested_object,58,1,unidade,Funções utilitárias puras de utils com entradas fixas.
+tests/test_utils.py,,test_get_value_from_dict,66,1,unidade,Funções utilitárias puras de utils com entradas fixas.
+tests/test_utils.py,,test_set_value,72,1,unidade,Funções utilitárias puras de utils com entradas fixas.
+tests/test_utils.py,,test_is_collection,90,1,unidade,Funções utilitárias puras de utils com entradas fixas.
+tests/test_utils.py,,test_from_timestamp,103,2,unidade,Funções utilitárias puras de utils com entradas fixas.
+tests/test_utils.py,,test_from_timestamp_with_negative_value,109,1,unidade,Funções utilitárias puras de utils com entradas fixas.
+tests/test_utils.py,,test_from_timestamp_with_overflow_value,115,1,unidade,Funções utilitárias puras de utils com entradas fixas.
+tests/test_utils.py,,test_from_timestamp_ms,128,2,unidade,Funções utilitárias puras de utils com entradas fixas.
+tests/test_utils.py,,test_from_timestamp_ms_rejects_booleans,135,2,unidade,Funções utilitárias puras de utils com entradas fixas.
+tests/test_utils.py,,test_function_field_using_type_annotation,141,1,unidade,Funções utilitárias puras de utils com entradas fixas.
+tests/test_validate.py,,test_url_absolute_valid,39,24,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_url_absolute_invalid,74,25,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_url_relative_valid,96,11,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_url_relative_invalid,117,11,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_url_relative_only_valid,133,5,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_url_relative_only_invalid,160,17,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_url_dont_require_tld_valid,178,7,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_url_dont_require_tld_invalid,195,7,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_url_custom_scheme,201,1,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_url_custom_scheme_case_insensitive,212,1,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_url_accepts_valid_file_urls,241,16,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_url_rejects_invalid_file_urls,256,5,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_url_relative_and_custom_schemes,262,1,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_url_custom_message,273,1,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_url_repr,279,1,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_url_rejects_invalid_relative_usage,291,1,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_url_idn_valid,310,6,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_url_idn_invalid,322,2,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_email_valid,344,11,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_email_invalid,369,15,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_email_idn_valid,387,7,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_email_idn_invalid,400,3,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_email_custom_message,406,1,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_email_repr,412,1,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_range_min,419,1,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_range_max,436,1,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_range_custom_message,453,1,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_range_repr,467,1,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_length_min,488,1,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_length_max,508,1,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_length_equal,528,1,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_length_custom_message,551,1,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_length_repr,569,1,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_equal,582,1,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_equal_custom_message,595,1,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_equal_repr,601,1,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_regexp_str,610,1,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_regexp_compile,626,1,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_regexp_custom_message,645,1,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_regexp_repr,652,1,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_predicate,665,1,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_predicate_custom_message,702,1,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_predicate_repr,715,1,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_noneof,728,1,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_noneof_custom_message,746,1,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_noneof_repr,755,1,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_oneof,764,1,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_oneof_options,787,1,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_oneof_text,809,1,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_oneof_custom_message,823,1,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_oneof_repr,839,1,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_containsonly_in_list,852,1,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_contains_only_unhashable_types,873,1,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_containsonly_in_tuple,889,1,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_contains_only_in_string,905,1,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_containsonly_custom_message,922,1,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_containsonly_repr,940,1,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_containsnoneof_error_message,953,1,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_containsnoneof_in_list,975,1,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_containsnoneof_unhashable_types,996,1,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_containsnoneof_in_tuple,1021,1,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_containsnoneof_in_string,1042,1,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_containsnoneof_custom_message,1063,1,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_containsnoneof_mixing_types,1072,1,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.
+tests/test_validate.py,,test_and,1091,1,unidade,Validador de validate testado isoladamente com entradas fixas; sem Schema.

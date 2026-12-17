@@ -1,0 +1,61 @@
+Ambiente de execução — Raio-X do Projeto Marshmallow
+Gerado em (UTC): 2026-12-16 02:10:51
+
+[Interpretador]
+Python: 3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0]
+Executável: /home/analu/Downloads/marshmallow/trabalho-es3-marshmallow/.venv/bin/python
+Implementação: CPython
+Plataforma: Linux-6.14.0-37-generic-x86_64-with-glibc2.39
+
+[Código analisado]
+Diretório: /home/analu/Downloads/marshmallow/trabalho-es3-marshmallow/marshmallow
+Commit: 6467453a50008eb489713c61875ba6645646b305
+Tag: 4.4.0-19-g6467453a
+Alterações pendentes: (vazio)
+
+[Pacotes instalados]
+colorama==0.4.6
+coverage==7.18.0
+iniconfig==2.3.1
+mando==0.7.1
+-e git+https://github.com/marshmallow-code/marshmallow.git@6467453a50008eb489713c61875ba6645646b305#egg=marshmallow
+packaging==26.4
+pluggy==1.7.0
+Pygments==2.21.0
+pytest==9.2.0
+pytest-cov==7.1.0
+radon==6.0.1
+simplejson==4.3.0
+six==1.17.0
+
+[SHA-256 dos arquivos analisados]
+f571c1453acf99b55a53e67c096a3c9e571ff59e55be4443dfb77596e26e01a3  src/marshmallow/__init__.py
+92215f3c6ad10106a42c11bd1bce3e60cb00b8202b6c4870a6227e8b0ea83399  src/marshmallow/class_registry.py
+bfceb327d9f2c3237b7ae887430f2125292e3f27ae7e552fbf48d956d7eb7bc3  src/marshmallow/constants.py
+eae4d17e84935bb687b1b4c73aff2c88069b6eba95cd680a543b78214f325a49  src/marshmallow/decorators.py
+e7eeb67a5f04cb6c39f71f050e1502e5a7cfbbadcd5e3ba62a201a80018bf5b6  src/marshmallow/error_store.py
+d4bdd91f040d7a5594e6e8c83ec38de6d67a5903e4eb8a411963727f0873eb4f  src/marshmallow/exceptions.py
+e7f89a5264fbfdfe9030bd8b257980df1aa093950102009e21acc7b42d465607  src/marshmallow/experimental/__init__.py
+006c654b5fa5b6d157038fca83c7a780c9829b997158bbc27c8533006eb77656  src/marshmallow/experimental/context.py
+fdefe50a81c532b891bf742cecaf31adff6b29d02929d697c1d411fd73fe1e17  src/marshmallow/fields.py
+69d5421b81ed7d815ec6a65386216c8b073f8b483c2cd588fdb17a723333dabd  src/marshmallow/orderedset.py
+f8b5ab7bc851624d67c900dc8e8d74a64325204066d9a2721a5a484e9d0256f5  src/marshmallow/schema.py
+eb7b22c63f7a9e7a5ce1e51cbe290d7959ad92dd3fa9f1d71fd0813cf9b847e8  src/marshmallow/types.py
+8f32c8c4a47664e12569d36c64be5d29fa92506df81fb8a40a984e3c70cf3d92  src/marshmallow/utils.py
+b62fbc4ba589fdf4a5fc39e82b0207f73cd62dcd0c2df618ac9ad6f8cea4cb67  src/marshmallow/validate.py
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  tests/__init__.py
+1d9017d3d90ca9ca517d928e70008fe58c58c8723d1251a58504d7ba4bcd43bf  tests/base.py
+8a6e204dade8798c79bd6f51b5343c7f439316afe7a9e5225265ddec4d185057  tests/conftest.py
+0840f9269e077404f7961dcf6f716676a3b6bc689e63594608c08290fb141c91  tests/foo_serializer.py
+bc61a1b174d0d7989271d03a7f1f0a3b87de30432d659110ce19aa8c5d6450e7  tests/test_context.py
+3a54f3f7811a0e887d54a625fba273b4c3d5bcb9c14fca538e3bd04e0b99bb31  tests/test_decorators.py
+0619e79e2920e78c422476e296d071522e09015d8faf44eb83dd2040dcb5f2e5  tests/test_deserialization.py
+2a853840c2ea55199ecf3378e5f8b959653062ac3b97edcbac41bed316d8a5f9  tests/test_error_store.py
+bf954d10a9e9f04b0ee3fcfff18489853fa8f3ccf3f88cc84f35d96655609b77  tests/test_exceptions.py
+9e38263a61a18ca553987c5d54fc907ec002a3b2a6a9a8b17bbae292e2504f95  tests/test_fields.py
+fa082be0d94ac0aefea9e3a3776ae825fdde936aeb09b722cb3d759a3b9dca06  tests/test_options.py
+78ae8b05c788c3612a4a71f6f2f6f6b7b0660f9f171f12f52d223e06d8dbfcfa  tests/test_registry.py
+6fbcb8b2e2cd16584f71ebac4532f63bb6bf0a5605055928ad37483beb49cad8  tests/test_schema.py
+a32d3cfca7594db21a0c530205518092715f751ea41ea57e9c09680ebfea3235  tests/test_serialization.py
+3f6d5a22032a1196a2dc35739b8c77175e80d98673e5359ac26ba36d8f9330f8  tests/test_utils.py
+a71b0ec86f4e775fa94763cb590d40431b55eae959f1dac098099c6fbbb9bff9  tests/test_validate.py
