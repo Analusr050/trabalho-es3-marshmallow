@@ -178,7 +178,6 @@ class CboResolver:
             target = imports[name]
             if target in self.project_classes:
                 return target
-            # símbolo do próprio projeto que não é classe (constante/função)
             if target.startswith("marshmallow."):
                 return None
             if self._is_class_like(target):
@@ -210,7 +209,6 @@ class CboResolver:
                         elif not chain.startswith("marshmallow.") and self._is_class_like(chain):
                             refs.add(chain)
                         return
-                    # atributo de instância/objeto (ex.: self.attr): visita a raiz
                     walk(n.value)
                     return
             if isinstance(n, ast.Name):
@@ -266,7 +264,6 @@ def main() -> None:
 
     resolver = CboResolver(project_classes)
 
-    # complexidade ciclomática via radon: método -> (cc, rank)
     cc_by_method: dict[tuple[str, int, str], tuple[int, str]] = {}
     cc_module: dict[tuple[str, str], tuple[int, str]] = {}
     for path in files:
@@ -303,7 +300,6 @@ def main() -> None:
         method_cplx: list[int] = []
         for m in method_nodes:
             cc, rank = cc_by_method.get((info.file, m.lineno, m.name), (1, "A"))
-            # radon nomeia método como "Classe.metodo" em alguns casos
             if (info.file, m.lineno, m.name) not in cc_by_method:
                 for (f, line, name), val in cc_by_method.items():
                     if f == info.file and line == m.lineno and name.endswith(f".{m.name}"):
@@ -391,7 +387,6 @@ def main() -> None:
         writer.writeheader()
         writer.writerows(method_rows)
 
-    # resumo no terminal
     total_methods = len(method_rows)
     ccs = [r["complexidade"] for r in method_rows]
     print(f"Classes analisadas: {len(class_rows)}")

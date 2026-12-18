@@ -85,7 +85,6 @@ def fig_pyramid(inv) -> None:
     ax.set_xlim(-5.8, 5.8)
     ax.set_ylim(-0.2, 3.4)
     ax.axis("off")
-    # base (unidade), meio (integração), topo (sistema)
     polys = [
         ([(-5.0, 0.0), (5.0, 0.0), (3.9, 1.05), (-3.9, 1.05)], "#0E7C7B", "Unidade", levels["unidade"], cases["unidade"], 69.4),
         ([(-3.9, 1.15), (3.9, 1.15), (2.6, 2.2), (-2.6, 2.2)], "#3B82A0", "Integração", levels["integracao"], cases["integracao"], 30.6),

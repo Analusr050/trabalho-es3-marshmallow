@@ -28,8 +28,6 @@ MUTED = RGBColor(0x47, 0x55, 0x69)
 LIGHT = RGBColor(0xF1, 0xF5, 0xF9)
 LIGHT2 = RGBColor(0xE2, 0xE8, 0xF0)
 WHITE = RGBColor(0xFF, 0xFF, 0xFF)
-CODE_BG = RGBColor(0x11, 0x1B, 0x2B)
-CODE_FG = RGBColor(0xE2, 0xE8, 0xF0)
 
 prs = Presentation()
 prs.slide_width = Inches(13.333)
@@ -182,30 +180,6 @@ def table(slide, rows, left, top, width, height, col_widths=None, font_size=11, 
     return shape
 
 
-def code_box(slide, code, left, top, width, height, size=10.5, title=None):
-    rect(slide, left, top, width, height, CODE_BG, shape=MSO_SHAPE.ROUNDED_RECTANGLE)
-    y = top + Inches(0.08)
-    if title:
-        text_box(slide, title, left + Inches(0.14), y, width - Inches(0.28), Inches(0.28), size=10, bold=True, color=RGBColor(0x7D, 0xD3, 0xD2), font="Consolas")
-        y += Inches(0.3)
-    shape = slide.shapes.add_textbox(left + Inches(0.12), y, width - Inches(0.24), height - (y - top) - Inches(0.08))
-    frame = shape.text_frame
-    frame.word_wrap = True
-    frame.margin_left = 0
-    frame.margin_right = 0
-    frame.margin_top = 0
-    frame.margin_bottom = 0
-    lines = code.strip("\n").split("\n")
-    for i, line in enumerate(lines):
-        para = frame.paragraphs[0] if i == 0 else frame.add_paragraph()
-        para.space_after = Pt(0)
-        run = para.add_run()
-        run.text = line
-        run.font.size = Pt(size)
-        run.font.name = "Consolas"
-        run.font.color.rgb = CODE_FG
-
-
 def slide_title():
     slide = new_slide()
     rect(slide, 0, 0, prs.slide_width, prs.slide_height, NAVY)
@@ -261,7 +235,9 @@ def slide_suite():
         "O clone do projeto é ignorado pelo Git do grupo; a versão fixada é documentada no README.",
     ], Inches(0.6), Inches(1.3), Inches(6.55), Inches(4.9), size=15, space=11)
     image_fit(slide, FIG / "fig_suite_casos.png", Inches(7.3), Inches(1.25), Inches(5.5), Inches(4.2))
-    code_box(slide, "cd marshmallow\nCOVERAGE_FILE=../analise/.coverage ../.venv/bin/python -m pytest -v \\\n  -p no:cacheprovider --cov=marshmallow --cov-branch \\\n  --cov-report=term-missing --cov-report=xml:../analise/cobertura.xml \\\n  --cov-report=json:../analise/coverage.json -o junit_family=legacy \\\n  --junitxml=../analise/resultados.xml | tee ../analise/suite.log", Inches(7.3), Inches(5.65), Inches(5.5), Inches(1.25), size=8.5)
+    rect(slide, Inches(7.3), Inches(5.65), Inches(5.5), Inches(1.25), LIGHT, line=LIGHT2, shape=MSO_SHAPE.ROUNDED_RECTANGLE)
+    text_box(slide, "Execução registrada", Inches(7.5), Inches(5.78), Inches(5.1), Inches(0.35), size=13, bold=True, color=TEAL)
+    text_box(slide, "Pytest com cobertura de linhas e branches, relatório JUnit e saída completa em analise/suite.log.", Inches(7.5), Inches(6.14), Inches(5.1), Inches(0.55), size=10.5, color=MUTED)
 
 
 def slide_pyramid():
@@ -402,8 +378,33 @@ def slide_testability():
         "Proposta: classe ClassRegistry instanciável, com registro padrão de módulo para compatibilidade da API pública.",
         "Ganho: testes criam ClassRegistry() novos e isolados, sem fixtures de limpeza e seguros para paralelismo.",
     ], Inches(0.6), Inches(1.25), Inches(6.3), Inches(5.55), size=13, space=8)
-    code_box(slide, "_registry = {}\n\ndef register(classname, cls):\n    module = cls.__module__\n    fullpath = f\"{module}.{classname}\"\n    if classname in _registry and not any(\n        each.__module__ == module\n        for each in _registry[classname]\n    ):\n        _registry[classname].append(cls)\n    elif classname not in _registry:\n        _registry[classname] = [cls]\n    if fullpath not in _registry:\n        _registry.setdefault(fullpath, []).append(cls)\n    else:\n        _registry[fullpath] = [cls]", Inches(7.1), Inches(1.25), Inches(5.7), Inches(2.8), size=8.2, title="ANTES")
-    code_box(slide, "class ClassRegistry:\n    def __init__(self) -> None:\n        self._registry = {}\n    def register(self, classname, cls) -> None:\n        ...\n    def get_class(self, classname, *, all=False):\n        ...\n\n_default_registry = ClassRegistry()\n_registry = _default_registry._registry\n\ndef register(classname, cls) -> None:\n    _default_registry.register(classname, cls)", Inches(7.1), Inches(4.18), Inches(5.7), Inches(2.62), size=8.5, title="DEPOIS")
+    panels = [
+        (
+            Inches(1.25),
+            "ANTES — registro global no módulo",
+            RED,
+            [
+                "Dicionário _registry único e mutável, compartilhado por toda a aplicação.",
+                "register() modifica o estado do módulo e exige limpeza manual entre testes.",
+                "Ordem de importação e execução interfere nos resultados.",
+            ],
+        ),
+        (
+            Inches(4.1),
+            "DEPOIS — registro instanciável",
+            TEAL,
+            [
+                "Classe ClassRegistry encapsula o próprio dicionário de registro.",
+                "Cada teste cria uma instância isolada, sem fixtures de limpeza e segura para paralelismo.",
+                "Registro padrão no módulo preserva a API pública existente.",
+            ],
+        ),
+    ]
+    for top, title, accent, items in panels:
+        rect(slide, Inches(7.1), top, Inches(5.7), Inches(2.65), LIGHT, line=LIGHT2, shape=MSO_SHAPE.ROUNDED_RECTANGLE)
+        rect(slide, Inches(7.1), top, Inches(0.07), Inches(2.65), accent)
+        text_box(slide, title, Inches(7.3), top + Inches(0.14), Inches(5.3), Inches(0.38), size=13, bold=True, color=accent)
+        bullets(slide, items, Inches(7.3), top + Inches(0.55), Inches(5.3), Inches(1.95), size=12.5, space=5)
 
 
 def slide_new_tests():
@@ -437,8 +438,33 @@ def slide_defects():
         "Correção sugerida: comparar apenas com collections.abc.Set e retornar NotImplemented para tipos incompatíveis.",
         "Bônus de contribuição externa: patch validado e pronto; PR ainda não aberto por ausência de credenciais no ambiente.",
     ], Inches(0.6), Inches(1.3), Inches(6.55), Inches(5.2), size=14, space=11)
-    code_box(slide, "def __eq__(self, other):\n    if isinstance(other, OrderedSet):\n        return (\n            len(self) == len(other)\n            and list(self) == list(other)\n        )\n    return set(self) == set(other)", Inches(7.35), Inches(1.3), Inches(5.5), Inches(1.9), size=9.2, title="orderedset.py · linhas 78–81")
-    code_box(slide, "@pytest.mark.xfail(strict=True)\ndef test_eq_non_iterable_returns_false_instead_of_raising(self):\n    assert OrderedSet([\"a\"]) != 42\n\n@pytest.mark.xfail(strict=True)\ndef test_eq_list_is_not_set_equality(self):\n    assert OrderedSet([\"a\", \"b\"]) != [\"a\", \"b\"]", Inches(7.35), Inches(3.4), Inches(5.5), Inches(2.0), size=8.2, title="tests/test_orderedset.py")
+    panels = [
+        (
+            Inches(1.3),
+            "EVIDÊNCIA — XFAIL ESTRITO",
+            BLUE,
+            [
+                "Cada defeito tem um teste dedicado marcado como xfail(strict=True).",
+                "Enquanto o defeito existe, a suíte permanece verde.",
+                "Quando o comportamento for corrigido, o teste vira XPASS e acusa a mudança.",
+            ],
+        ),
+        (
+            Inches(3.4),
+            "CORREÇÃO PROPOSTA",
+            TEAL,
+            [
+                "Restringir a igualdade a instâncias de collections.abc.Set.",
+                "Retornar NotImplemented para tipos incompatíveis.",
+                "Validar o patch com a suíte e manter os testes como documentação viva.",
+            ],
+        ),
+    ]
+    for top, title, accent, items in panels:
+        rect(slide, Inches(7.35), top, Inches(5.5), Inches(1.95), LIGHT, line=LIGHT2, shape=MSO_SHAPE.ROUNDED_RECTANGLE)
+        rect(slide, Inches(7.35), top, Inches(0.07), Inches(1.95), accent)
+        text_box(slide, title, Inches(7.55), top + Inches(0.12), Inches(5.1), Inches(0.38), size=13, bold=True, color=accent)
+        bullets(slide, items, Inches(7.55), top + Inches(0.5), Inches(5.1), Inches(1.35), size=12.5, space=4)
     rect(slide, Inches(7.35), Inches(5.65), Inches(5.5), Inches(1.15), LIGHT, line=LIGHT2, shape=MSO_SHAPE.ROUNDED_RECTANGLE)
     text_box(slide, "Resultado: 12 testes adicionados · 10 passed · 2 xfailed", Inches(7.55), Inches(5.8), Inches(5.1), Inches(0.4), size=14, bold=True, color=TEAL)
     text_box(slide, "Defeitos reais revelados apenas ao testar métodos antes descobertos.", Inches(7.55), Inches(6.22), Inches(5.1), Inches(0.45), size=11.5, color=MUTED)

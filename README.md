@@ -40,7 +40,7 @@ nesse commit e os números do relatório valem para ele.
 | `analise/ambiente.txt` | Ambiente de execução e hashes do código medido |
 | `testes-novos/` | Novos testes (`test_orderedset.py`) e patch para PR (Etapa 7) |
 | `relatorio/` | Relatórios das etapas e relatório final consolidado em PDF |
-| `relatorio/RELATORIO_FINAL.pdf` | Relatório final consolidado (29 páginas, Etapas 1 a 7) |
+| `relatorio/RELATORIO_FINAL.pdf` | Relatório final consolidado (16 páginas, Etapas 1 a 7) |
 | `slides/APRESENTACAO.pptx`, `slides/APRESENTACAO.pdf` | Apresentação final dos resultados |
 
 ## Ambiente e reprodução
