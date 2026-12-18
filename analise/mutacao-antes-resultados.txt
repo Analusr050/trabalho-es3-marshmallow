@@ -1,0 +1,29 @@
+    marshmallow.orderedset.xǁOrderedSetǁdiscard__mutmut_6: survived
+    marshmallow.orderedset.xǁOrderedSetǁdiscard__mutmut_7: survived
+    marshmallow.orderedset.xǁOrderedSetǁ__reversed____mutmut_1: no tests
+    marshmallow.orderedset.xǁOrderedSetǁ__reversed____mutmut_2: no tests
+    marshmallow.orderedset.xǁOrderedSetǁ__reversed____mutmut_3: no tests
+    marshmallow.orderedset.xǁOrderedSetǁ__reversed____mutmut_4: no tests
+    marshmallow.orderedset.xǁOrderedSetǁ__reversed____mutmut_5: no tests
+    marshmallow.orderedset.xǁOrderedSetǁ__reversed____mutmut_6: no tests
+    marshmallow.orderedset.xǁOrderedSetǁ__reversed____mutmut_7: no tests
+    marshmallow.orderedset.xǁOrderedSetǁpop__mutmut_1: no tests
+    marshmallow.orderedset.xǁOrderedSetǁpop__mutmut_2: no tests
+    marshmallow.orderedset.xǁOrderedSetǁpop__mutmut_3: no tests
+    marshmallow.orderedset.xǁOrderedSetǁpop__mutmut_4: no tests
+    marshmallow.orderedset.xǁOrderedSetǁpop__mutmut_5: no tests
+    marshmallow.orderedset.xǁOrderedSetǁpop__mutmut_6: no tests
+    marshmallow.orderedset.xǁOrderedSetǁpop__mutmut_7: no tests
+    marshmallow.orderedset.xǁOrderedSetǁpop__mutmut_8: no tests
+    marshmallow.orderedset.xǁOrderedSetǁpop__mutmut_9: no tests
+    marshmallow.orderedset.xǁOrderedSetǁpop__mutmut_10: no tests
+    marshmallow.orderedset.xǁOrderedSetǁpop__mutmut_11: no tests
+    marshmallow.orderedset.xǁOrderedSetǁpop__mutmut_12: no tests
+    marshmallow.orderedset.xǁOrderedSetǁpop__mutmut_13: no tests
+    marshmallow.orderedset.xǁOrderedSetǁ__repr____mutmut_1: no tests
+    marshmallow.orderedset.xǁOrderedSetǁ__repr____mutmut_2: no tests
+    marshmallow.orderedset.xǁOrderedSetǁ__eq____mutmut_1: survived
+    marshmallow.orderedset.xǁOrderedSetǁ__eq____mutmut_2: survived
+    marshmallow.orderedset.xǁOrderedSetǁ__eq____mutmut_3: survived
+    marshmallow.orderedset.xǁOrderedSetǁ__eq____mutmut_4: survived
+    marshmallow.orderedset.xǁOrderedSetǁ__eq____mutmut_5: survived

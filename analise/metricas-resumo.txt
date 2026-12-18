@@ -1,0 +1,42 @@
+Classes analisadas: 63
+Métodos/funções analisados: 230
+Complexidade ciclomática média: 3.16 | máxima: 24
+LCOM médio: 5.16 | CBO médio: 2.32
+
+Top 10 complexidade de método:
+   24 D  schema.py::Schema._deserialize (L597)
+   19 C  schema.py::Schema._init_fields (L982)
+   18 C  fields.py::Mapping._deserialize (L1684)
+   17 C  schema.py::Schema._invoke_field_validators (L1124)
+   13 C  fields.py::Nested.schema (L555)
+   13 C  schema.py::Schema._do_load (L842)
+   12 C  error_store.py::(módulo).merge_errors (L37)
+   11 C  fields.py::Mapping._serialize (L1658)
+   10 B  schema.py::SchemaMeta.resolve_hooks (L158)
+   10 B  schema.py::Schema.__init__ (L408)
+
+Top 10 LCOM:
+  LCOM=204 LCOM4= 3 CBO=15  schema.py::Schema
+  LCOM= 63 LCOM4= 2 CBO= 3  fields.py::Field
+  LCOM= 17 LCOM4= 1 CBO= 3  fields.py::Number
+  LCOM= 10 LCOM4= 5 CBO= 0  constants.py::_Missing
+  LCOM=  7 LCOM4= 3 CBO= 1  orderedset.py::OrderedSet
+  LCOM=  6 LCOM4= 4 CBO= 2  schema.py::SchemaMeta
+  LCOM=  3 LCOM4= 1 CBO= 6  fields.py::Nested
+  LCOM=  3 LCOM4= 2 CBO= 2  fields.py::UUID
+  LCOM=  3 LCOM4= 2 CBO= 1  validate.py::Validator
+  LCOM=  2 LCOM4= 2 CBO= 4  fields.py::Pluck
+
+Top 10 CBO:
+  CBO= 15 LCOM=204  schema.py::Schema
+  CBO=  7 LCOM=  0  fields.py::Mapping
+  CBO=  6 LCOM=  3  fields.py::Nested
+  CBO=  6 LCOM=  0  fields.py::List
+  CBO=  6 LCOM=  0  fields.py::Tuple
+  CBO=  5 LCOM=  0  fields.py::Enum
+  CBO=  4 LCOM=  2  fields.py::Pluck
+  CBO=  4 LCOM=  0  fields.py::Decimal
+  CBO=  4 LCOM=  1  fields.py::IP
+  CBO=  4 LCOM=  1  fields.py::IPInterface
+
+CSVs gerados em: /home/njota/projeto marshmallow/trabalho-es3-marshmallow/analise/metricas-classes.csv e /home/njota/projeto marshmallow/trabalho-es3-marshmallow/analise/metricas-metodos.csv

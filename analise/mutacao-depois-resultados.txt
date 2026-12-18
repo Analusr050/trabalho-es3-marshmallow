@@ -1,0 +1,1 @@
+mutmut results: nenhum mutante sobrevivente, nenhum timeout — 59/59 mortos.

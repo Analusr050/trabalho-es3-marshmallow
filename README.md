@@ -19,19 +19,23 @@ nesse commit e os números do relatório valem para ele.
 | `scripts/inventario_testes.py` | Inventaria os métodos `test_*` via AST e conta os casos coletados pelo pytest |
 | `scripts/classificar_testes.py` | Preenche nível (unidade/integração/sistema) e justificativa de cada teste |
 | `scripts/cobertura_classes.py` | Gera a cobertura C0/C1 por arquivo/classe a partir de `analise/coverage.json` |
-| `scripts/metricas_projeto.py` | Calcula LCOM, CBO e complexidade ciclomática (Etapa 4) |
-| `analise/metricas-classes.csv`, `analise/metricas-complexidade.csv` | Métricas por classe e por método |
-| `relatorio/METRICAS_PROJETO.md` | Relatório da Etapa 4 |
-| `relatorio/LEITURA_TESTES.md` | Relatório da Etapa 5 (amostra, FIRST e dublês) |
+| `scripts/metricas_projeto.py` | Calcula LCOM, LCOM4, CBO e complexidade ciclomática (radon) das classes/métodos |
 | `analise/inventario-testes.csv` | 653 métodos com casos, nível e justificativa |
 | `analise/cobertura-classes.csv` | 63 classes com C0/C1, lacunas e branches faltantes |
+| `analise/metricas-classes.csv` | 63 classes com LCOM, LCOM4, CBO, WMC e CC máxima/média |
+| `analise/metricas-metodos.csv` | 230 métodos/funções com complexidade ciclomática e rank |
 | `relatorio/CLASSIFICACAO_PIRAMIDE_TESTES.md` | Relatório da Etapa 2 (pirâmide de testes) |
 | `relatorio/COBERTURA_TESTES.md` | Relatório da Etapa 3 (cobertura C0/C1 e lacunas) |
+| `relatorio/METRICAS_PROJETO.md` | Relatório da Etapa 4 (LCOM, CBO e complexidade ciclomática) |
+| `relatorio/LEITURA_QUALITATIVA_TESTES.md` | Relatório da Etapa 5 (amostra de 20 testes, FIRST e dublês) |
+| `relatorio/TESTABILIDADE.md` | Relatório da Etapa 6 (testabilidade e proposta de refatoração) |
+| `relatorio/CONTRIBUICAO_NOVOS_TESTES.md` | Relatório da Etapa 7 (novos testes, defeitos e mutação) |
+| `analise/mutacao-*.log`, `analise/mutacao-*-cicd.json` | Evidências do teste de mutação antes/depois (mutmut) |
 | `analise/suite.log` | Saída completa da suíte (um teste por linha) |
 | `analise/resultados.xml` | Resultados no formato JUnit |
 | `analise/cobertura.xml`, `analise/coverage.json`, `analise/.coverage` | Cobertura C0/C1 (Cobertura, JSON e base do coverage.py) |
 | `analise/ambiente.txt` | Ambiente de execução e hashes do código medido |
-| `testes-novos/` | Novos testes e patch (Etapa 7) |
+| `testes-novos/` | Novos testes (`test_orderedset.py`) e patch para PR (Etapa 7) |
 | `relatorio/` | Relatórios das etapas |
 | `slides/` | Apresentação final |
 
@@ -62,6 +66,17 @@ COVERAGE_FILE=../analise/.coverage ../.venv/bin/python -m pytest -v \
 
 Resultado obtido: **1.195 passed**, C0 98,18 % (1.778/1.811 comandos), C1 97,13 %
 (542/558 branches), cobertura combinada 97,93 %.
+
+Etapas 4 e 7 (métricas e novos testes):
+
+```bash
+.venv/bin/python scripts/metricas_projeto.py
+.venv/bin/python -m pytest -q -p no:cacheprovider marshmallow/tests/test_orderedset.py
+```
+
+Com os novos testes: **1.205 passed, 2 xfailed**; mutmut 3.10.0 matou 59/59 mutantes de
+`orderedset.py` (antes: 30 mortos, 7 sobreviventes, 22 sem testes). Detalhes e comandos de
+reprodução em `relatorio/CONTRIBUICAO_NOVOS_TESTES.md`.
 
 ## Relatório de testes atual
 
