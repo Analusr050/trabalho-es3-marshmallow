@@ -20,6 +20,9 @@ nesse commit e os números do relatório valem para ele.
 | `scripts/classificar_testes.py` | Preenche nível (unidade/integração/sistema) e justificativa de cada teste |
 | `scripts/cobertura_classes.py` | Gera a cobertura C0/C1 por arquivo/classe a partir de `analise/coverage.json` |
 | `scripts/metricas_projeto.py` | Calcula LCOM, LCOM4, CBO e complexidade ciclomática (radon) das classes/métodos |
+| `scripts/gerar_figuras.py` | Gera os gráficos da análise em `analise/figuras/` |
+| `scripts/gerar_relatorio_pdf.py` | Gera o relatório final consolidado em PDF com ReportLab |
+| `scripts/gerar_slides.py` | Gera a apresentação em `.pptx` e converte para `.pdf` |
 | `analise/inventario-testes.csv` | 653 métodos com casos, nível e justificativa |
 | `analise/cobertura-classes.csv` | 63 classes com C0/C1, lacunas e branches faltantes |
 | `analise/metricas-classes.csv` | 63 classes com LCOM, LCOM4, CBO, WMC e CC máxima/média |
@@ -36,8 +39,9 @@ nesse commit e os números do relatório valem para ele.
 | `analise/cobertura.xml`, `analise/coverage.json`, `analise/.coverage` | Cobertura C0/C1 (Cobertura, JSON e base do coverage.py) |
 | `analise/ambiente.txt` | Ambiente de execução e hashes do código medido |
 | `testes-novos/` | Novos testes (`test_orderedset.py`) e patch para PR (Etapa 7) |
-| `relatorio/` | Relatórios das etapas |
-| `slides/` | Apresentação final |
+| `relatorio/` | Relatórios das etapas e relatório final consolidado em PDF |
+| `relatorio/RELATORIO_FINAL.pdf` | Relatório final consolidado (29 páginas, Etapas 1 a 7) |
+| `slides/APRESENTACAO.pptx`, `slides/APRESENTACAO.pdf` | Apresentação final dos resultados |
 
 ## Ambiente e reprodução
 
@@ -46,7 +50,7 @@ pytest 9.2.0.
 
 ```bash
 python3 -m venv .venv
-.venv/bin/python -m pip install -e ./marshmallow pytest pytest-cov simplejson radon
+.venv/bin/python -m pip install -e ./marshmallow pytest pytest-cov simplejson radon reportlab python-pptx Pillow
 .venv/bin/python scripts/ambiente.py
 .venv/bin/python scripts/metricas_projeto.py
 ```
@@ -77,6 +81,16 @@ Etapas 4 e 7 (métricas e novos testes):
 Com os novos testes: **1.205 passed, 2 xfailed**; mutmut 3.10.0 matou 59/59 mutantes de
 `orderedset.py` (antes: 30 mortos, 7 sobreviventes, 22 sem testes). Detalhes e comandos de
 reprodução em `relatorio/CONTRIBUICAO_NOVOS_TESTES.md`.
+
+Relatório final consolidado e apresentação (o PDF dos slides requer LibreOffice):
+
+```bash
+python3 scripts/gerar_figuras.py
+.venv/bin/python scripts/gerar_relatorio_pdf.py
+.venv/bin/python scripts/gerar_slides.py
+```
+
+Saídas: `relatorio/RELATORIO_FINAL.pdf`, `slides/APRESENTACAO.pptx` e `slides/APRESENTACAO.pdf`.
 
 ## Relatório de testes atual
 
