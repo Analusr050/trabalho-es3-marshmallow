@@ -19,6 +19,10 @@ nesse commit e os números do relatório valem para ele.
 | `scripts/inventario_testes.py` | Inventaria os métodos `test_*` via AST e conta os casos coletados pelo pytest |
 | `scripts/classificar_testes.py` | Preenche nível (unidade/integração/sistema) e justificativa de cada teste |
 | `scripts/cobertura_classes.py` | Gera a cobertura C0/C1 por arquivo/classe a partir de `analise/coverage.json` |
+| `scripts/metricas_projeto.py` | Calcula LCOM, CBO e complexidade ciclomática (Etapa 4) |
+| `analise/metricas-classes.csv`, `analise/metricas-complexidade.csv` | Métricas por classe e por método |
+| `relatorio/METRICAS_PROJETO.md` | Relatório da Etapa 4 |
+| `relatorio/LEITURA_TESTES.md` | Relatório da Etapa 5 (amostra, FIRST e dublês) |
 | `analise/inventario-testes.csv` | 653 métodos com casos, nível e justificativa |
 | `analise/cobertura-classes.csv` | 63 classes com C0/C1, lacunas e branches faltantes |
 | `relatorio/CLASSIFICACAO_PIRAMIDE_TESTES.md` | Relatório da Etapa 2 (pirâmide de testes) |
@@ -40,6 +44,7 @@ pytest 9.2.0.
 python3 -m venv .venv
 .venv/bin/python -m pip install -e ./marshmallow pytest pytest-cov simplejson radon
 .venv/bin/python scripts/ambiente.py
+.venv/bin/python scripts/metricas_projeto.py
 ```
 
 Suíte com cobertura (gera os relatórios em `analise/`, sem sujar o clone):
